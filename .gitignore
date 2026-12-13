@@ -1,0 +1,8 @@
+out/
+netflow.properties
+data/
+reports/*.csv
+reports/*.txt
+*.class
+.idea/
+.vscode/

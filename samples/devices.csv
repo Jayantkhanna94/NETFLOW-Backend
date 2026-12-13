@@ -1,0 +1,7 @@
+name,type,ip,location
+Switch-Library-02,SWITCH,10.0.4.2,Library
+"AP-Canteen, North",ACCESS_POINT,10.0.4.30,Canteen
+Server-Backup-01,SERVER,10.0.4.50,Data Center
+BadIpDevice,ROUTER,999.1.1.1,Main Building
+UnknownType,TOASTER,10.0.4.60,Hostel Block B
+Core-Router-01,ROUTER,10.0.0.1,Main Building

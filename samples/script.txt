@@ -1,0 +1,6 @@
+# NetFlow script: one command per line
+STATUS 7 ONLINE
+INCIDENT "Cable cut near lab" HIGH 5
+NOTIFY "Maintenance window tonight at 11 PM"
+STATUS 99 OFFLINE
+FLY 1 2
