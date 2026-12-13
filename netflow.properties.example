@@ -1,0 +1,5 @@
+# Optional local config. Environment variables NETFLOW_DB_USER / NETFLOW_DB_PASSWORD override these.
+db.driver=com.mysql.cj.jdbc.Driver
+db.url=jdbc:mysql://localhost:3306/netflow_backend?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+db.user=root
+db.password=
